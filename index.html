@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Jakub Żurawski – portfolio wideo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111213);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5a5a5a,#a8a8a8);--alt:light-dark(#f3f3f2,#18191a);--dk:#0f1011}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.w{max-width:1240px;margin:auto;padding:0 max(16px,4vw)}
+section{padding:clamp(48px,7vw,96px) 0}
+h1,h2,.t{font-stretch:62%;font-weight:850;line-height:1;text-transform:uppercase;text-wrap:balance;margin:0}
+h2{font-size:clamp(36px,5.5vw,52px);margin-bottom:10px}
+p{margin:0;max-width:62ch}
+.lead{color:var(--mut);margin-bottom:36px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:inherit;font-weight:700;cursor:pointer;background:#fff;color:#111}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+
+nav{position:sticky;top:0;z-index:5;background:var(--dk);color:#fff;border-bottom:1px solid #26282a}
+nav .w{display:flex;align-items:center;gap:22px;min-height:60px}
+nav .t{font-size:24px;margin-right:auto}
+nav a:not(.t){font-size:15px;color:#c9c9c9}nav a:not(.t):hover{color:#fff}
+nav .btn{min-height:40px;padding:0 16px;color:#111}nav .btn:hover{color:#111}
+@media(max-width:700px){nav a:not(.t):not(.btn){display:none}}
+
+header{background:var(--dk);color:#fff;padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,96px)}
+header .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){header .w{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(56px,9vw,112px);line-height:.92}
+header .sub{font-size:clamp(18px,2vw,21px);color:#d0d0d0;margin:22px 0 30px;max-width:30ch}
+header .cta{display:flex;flex-wrap:wrap;gap:12px}
+.cap{margin-top:14px;color:#bdbdbd;font-size:15px}.cap b{color:#fff}
+
+.strip{background:var(--alt);padding:30px 0;border-bottom:1px solid light-dark(#e4e4e4,#242526)}
+.strip .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:20px 32px;align-items:center}
+.strip b{display:block;font-stretch:62%;font-weight:850;font-size:clamp(34px,4vw,46px);line-height:1}
+.strip span{font-size:15px;color:var(--mut)}
+.steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:700;font-size:15px;margin-top:6px}
+.steps i{font-style:normal;background:var(--ink);color:var(--bg);border-radius:6px;padding:5px 10px}
+
+.f{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#222}
+.f img{transition:transform .35s}
+.f .pb{position:absolute;left:14px;bottom:14px;width:48px;height:48px;border-radius:50%;background:#fffffff0;display:grid;place-items:center;box-shadow:0 4px 16px #0006}
+.f .pb::after{content:"";border-left:16px solid #111;border-block:10px solid transparent;margin-left:4px}
+.f .d{position:absolute;right:10px;bottom:10px;background:#000c;color:#fff;font-size:14px;font-weight:700;padding:3px 8px;border-radius:5px;font-variant-numeric:tabular-nums}
+.f .tag{position:absolute;left:10px;top:10px;background:#000c;color:#fff;font-size:13px;font-weight:700;padding:3px 8px;border-radius:5px}
+a.card:hover img{transform:scale(1.04)}
+a.card:hover .ttl{text-decoration:underline;text-underline-offset:4px}
+.ttl{display:block;font-weight:800;font-size:19px;line-height:1.25;margin-top:14px}
+.meta{color:var(--mut);font-size:15px;margin-top:4px}
+.role{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:2px 10px}
+
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.g3 .f{aspect-ratio:4/5}
+@media(max-width:720px){.g3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.g3 .card:first-child{grid-column:1/-1}.g3 .card:first-child .f{aspect-ratio:16/10}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:36px 24px}
+.alt{background:var(--alt)}
+.feat .f .pb{width:72px;height:72px}.feat .f .pb::after{border-left-width:23px;border-block-width:14px;margin-left:6px}
+
+.contact{background:var(--dk);color:#fff}
+.contact h2{font-size:clamp(40px,7vw,80px)}
+.contact .mail{display:block;font-stretch:75%;font-weight:800;font-size:clamp(24px,4.4vw,48px);overflow-wrap:anywhere;margin:18px 0 26px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+footer{background:var(--dk);color:#8d8d8d;font-size:14px;padding:0 0 28px}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="w"><a class="t" href="#top">Jakub Żurawski</a><a href="#shorts">Shortsy</a><a href="#chrobry">Chrobry Głogów</a><a href="#slask">Śląsknet</a><a class="btn" href="#kontakt">Kontakt</a></div></nav>
+
+<header id="top"><div class="w">
+ <div>
+  <h1>Jakub<br>Żurawski</h1>
+  <p class="sub">Kulisy meczowe, rolki i shortsy. Montuję od sześciu lat, ostatnio dla Chrobrego Głogów i Śląsknetu.</p>
+  <div class="cta"><a class="btn" href="https://www.youtube.com/watch?v=28nf-kHajwc" target="_blank" rel="noopener">Obejrzyj najlepszy odcinek</a><a class="btn o" href="#kontakt">Napisz do mnie</a></div>
+ </div>
+ <div class="feat">
+  <a class="card" href="https://www.youtube.com/watch?v=28nf-kHajwc" target="_blank" rel="noopener" aria-label="W Łodzi z charakterem – otwórz na YouTube"><span class="f"><img src="thumbs/28nf-kHajwc.jpg" width="1280" height="720" alt="Miniatura odcinka „W Łodzi z charakterem”"><span class="tag">Najlepiej zacząć od tego</span><span class="pb"></span></span></a>
+  <p class="cap"><b>W Łodzi z charakterem</b> kulisy meczu ŁKS Łódź - Chrobry dla ChrobryTV. Pomysł, nagrania, montaż i publikacja: wszystko moje.</p>
+  
+ </div>
+</div></header>
+
+<div class="strip"><div class="w">
+ <div><b>6 lat</b><span>montażu wideo</span></div>
+ <div><b>Klub i redakcja</b><span>Chrobry Głogów i Śląsknet</span></div>
+ <div><span>Kulisy Chrobrego robię sam, od początku do końca:</span><div class="steps"><i>pomysł</i>→<i>nagrania</i>→<i>montaż</i>→<i>publikacja</i></div></div>
+</div></div>
+
+<section id="shorts"><div class="w">
+ <h2>Rolki i shortsy</h2>
+ <div class="g3" id="shortsList"></div>
+</div></section>
+
+<section class="alt" id="chrobry"><div class="w">
+ <h2>Kulisy Chrobrego Głogów</h2>
+ <p class="lead">Seria "wokół meczu" dla ChrobryTV. Pomysł, nagrania, montaż i publikacja - wszystko po mojej stronie.</p>
+ <div class="grid" id="chrobryList"></div>
+</div></section>
+
+<section id="slask"><div class="w">
+ <h2>Kulisy Śląsknetu</h2>
+ <p class="lead">Materiały redakcji o Śląsku Wrocław.</p>
+ <div class="grid" id="slaskList"></div>
+</div></section>
+
+<section class="contact" id="kontakt"><div class="w">
+ <h2>Kontakt</h2>
+ <p>Chętnie opowiem więcej o swojej pracy i pokażę kolejne materiały.</p>
+ <a class="mail" href="mailto:jzurawski1807@gmail.com">jzurawski1807@gmail.com</a>
+ <div class="row"><button class="btn" id="copy" type="button">Kopiuj adres e-mail</button><a class="btn o" href="mailto:jzurawski1807@gmail.com">Napisz wiadomość</a><span id="ok" role="status"></span></div>
+</div></section>
+<script>
+{
+const shorts = [
+ {id:'mREPV1Wypck', s:1, c:'Śląsknet', t:'„Może będzie tak, że się obudzimy i będzie jakiś nowy transfer”', r:'Nagrania, montaż, publikacja'},
+ {id:'r6XvL9VFI-Q', s:1, c:'ChrobryTV', t:'Yehor Sharabura', r:'Pomysł'},
+ {id:'yn1rPA6UQXk', s:1, c:'ChrobryTV', t:'Po meczu z Lechią :)', r:'Pomysł'}
+];
+const chrobryRole = 'Pomysł, nagrania, montaż, publikacja';
+const chrobry = [
+ {id:'DKioOQzHI5I', t:'Finał we mgle dla Chrobrego', m:'Bruk-Bet Termalica - Chrobry', d:'15:33'},
+ {id:'Nb0x6bAZ7LQ', t:'Na to czekaliśmy!', m:'Chrobry - Ruch Chorzów', d:'14:18'},
+ {id:'4GkyYESSpv0', t:'Tydzień derbowy!', m:'Miedź Legnica - Chrobry', d:'29:38'},
+ {id:'ak6RLfS5MO8', t:'Mamy baraże!', m:'Wokół meczu: Chrobry - Znicz Pruszków', d:'15:06'},
+ {id:'uCDd9hzBTlU', t:'Kolejny krok, jeszcze pięć', m:'Wokół meczu: Chrobry - Stal Mielec', d:'8:08'},
+ {id:'GS5rqrixyXY', t:'Inauguracja na „piątkę”', m:'Stal Rzeszów - Chrobry', d:'12:12'}
+].map(v => ({...v, r: chrobryRole}));
+const slask = [
+ {id:'xH1jIeaDYCg', t:'Decydujące minuty, wielkie emocje', m:'Śląsk - Raków. Dwie bramki w końcówce i euforia na trybunach.', d:'13:37', r:'Montaż, publikacja'},
+ {id:'iZzmZMF8Z2g', t:'15 kolejek czekania...', m:'Wyjazd do Szczecina i pierwsze wyjazdowe zwycięstwo Śląska w sezonie.', d:'18:06', r:'Montaż, publikacja'},
+ {id:'buMF_UEgO3A', t:'Wizyta u piłkarzy ręcznych Śląska', m:'Kulisy meczu piłki ręcznej we Wrocławiu.', d:'14:05', r:'Montaż'}
+];
+const card = v => {
+ const url = v.s ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`;
+ const [w, h] = v.s ? [1080, 1920] : [1280, 720];
+ return `<a class="card" href="${url}" target="_blank" rel="noopener">
+ <span class="f"><img src="thumbs/${v.id}.jpg" width="${w}" height="${h}" loading="lazy" alt="">${v.c ? `<span class="tag">${v.c}</span>` : ''}<span class="pb"></span>${v.d ? `<span class="d">${v.d}</span>` : ''}</span>
+ <span class="ttl">${v.t}</span>${v.m ? `<p class="meta">${v.m}</p>` : ''}<span class="role">${v.r}</span></a>`;
+};
+for (const [el, list] of [['shortsList', shorts], ['chrobryList', chrobry], ['slaskList', slask]])
+ document.getElementById(el).innerHTML = list.map(card).join('');
+
+const ok = document.getElementById('ok');
+document.getElementById('copy').addEventListener('click', async () => {
+ try { await navigator.clipboard.writeText('jzurawski1807@gmail.com'); ok.textContent = 'Skopiowano'; }
+ catch { ok.textContent = 'Zaznacz adres powyżej i skopiuj ręcznie'; }
+});
+}
+</script>
+</body>
+</html>
